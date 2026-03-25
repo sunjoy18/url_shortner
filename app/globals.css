@@ -1,0 +1,26 @@
+:root {
+  --bg: #0c0c0f;
+  --text: #f0f0f5;
+  --muted: rgba(240, 240, 245, 0.45);
+  --surface: #14141a;
+  --surface2: #1a1a22;
+  --border: rgba(255, 255, 255, 0.08);
+  --accent: #ff3e3e;
+  --sans: var(--font-dm-sans), system-ui, sans-serif;
+  --mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  -webkit-font-smoothing: antialiased;
+}
